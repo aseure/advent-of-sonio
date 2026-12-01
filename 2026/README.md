@@ -65,6 +65,10 @@ Running against an example input:
 clojure -M:run 1 1 inputs/day01-example.txt
 ```
 
+## Code review
+
+In Claude Code, `/analyze-solution src/aoc/day01.clj` writes a senior-style review of that file to `reviews/day01.clj.md`.
+
 ## REPL
 
 ```sh
