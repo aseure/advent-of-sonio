@@ -16,13 +16,16 @@
         value (nth splits 2)]
     [(parse-tag tag) vr value]))
 
+(defn- private-tag? [[[group _] _ _]]
+  (-> group
+      (#(Long/parseLong % 16))
+      (odd?)))
+
 (defn part1 [input]
   (let [data (parse input)]
     (->> data
          (map parse-dicom-line)
-         (map (fn [[[group _] _ _]] group))
-         (map #(Long/parseLong % 16))
-         (filter odd?)
+         (filter private-tag?)
          (count))))
 
 (defn part2 [input]
