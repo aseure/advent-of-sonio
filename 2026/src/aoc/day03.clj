@@ -1,13 +1,39 @@
 (ns aoc.day03
   (:require [clojure.string :as str]))
 
+(import '(java.time LocalTime)
+        '(java.time.format DateTimeFormatter))
+
+(defn- parse-hms [ts]
+  (let [formatter (DateTimeFormatter/ofPattern "HH:mm:ss")]
+    (LocalTime/parse ts formatter)))
+
+(defn parse-line [line]
+  (let [[ts door] (str/split line #"\s" 2)]
+    {:ts (parse-hms ts) :door door}))
+
+(defn- in-window [t1 t2]
+  (< (- (.toSecondOfDay t2) (.toSecondOfDay t1)) 5))
+
+(defn- dedup-by [times]
+  (reduce (fn [acc ts]
+            (if-let [last-ts (peek acc)]
+              (if (in-window last-ts ts) acc (conj acc ts))
+              (conj acc ts)))
+          []
+          (sort times)))
+
 (defn parse [input]
-  (str/split-lines input))
+  (->> (str/split-lines input)
+       (map parse-line)))
 
 (defn part1 [input]
-  (let [data (parse input)]
-    :todo))
+  (->> (parse input)
+       (group-by :door)
+       vals
+       (map (comp count dedup-by sort (partial map :ts)))
+       (reduce +)))
 
 (defn part2 [input]
-  (let [data (parse input)]
-    :todo))
+  (->> (parse input)
+       :todo))
