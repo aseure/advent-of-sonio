@@ -21,7 +21,7 @@
               (if (in-window last-ts ts) acc (conj acc ts))
               (conj acc ts)))
           []
-          (sort times)))
+          times))
 
 (defn parse [input]
   (->> (str/split-lines input)
@@ -34,6 +34,19 @@
        (map (comp count dedup-by sort (partial map :ts)))
        (reduce +)))
 
+(defn- dedup-by-buggy [times]
+  (first
+   (reduce (fn [[accepted prev] ts]
+             [(if (and prev (in-window prev ts))
+                accepted
+                (conj accepted ts))
+              ts])
+           [[] nil]
+           times)))
+
 (defn part2 [input]
   (->> (parse input)
-       :todo))
+       (group-by :door)
+       vals
+       (map (comp count dedup-by-buggy sort (partial map :ts)))
+       (reduce +)))
