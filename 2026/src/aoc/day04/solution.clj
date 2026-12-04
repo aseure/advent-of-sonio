@@ -23,14 +23,18 @@
          count)))
 
 (defn part2 [input]
-  (-> (->> (parse input)
-           (take 20)
-           (map parse-key)
-           (group-by :receipt))
-      (update-vals (comp sort (partial mapv :time-prefix)))
-      ; (->> (group-by val))
-      ;; reduce by max
-      prn))
+  (let [receipt->date
+        (-> (->> (parse input)
+                 (map parse-key)
+                 (group-by :receipt))
+            (update-vals (comp first sort (partial mapv :time-prefix))))
+        counts (frequencies (vals receipt->date))
+        top (apply max (vals counts))]
+    (->> counts
+         (filter #(= top (val %)))
+         (sort-by key)
+         first
+         key)))
 
 (comment
   (part1 input)
