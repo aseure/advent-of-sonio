@@ -6,7 +6,11 @@
 
 (defn part1 [input]
   (let [data (parse input)]
-    :todo))
+    (->> data
+         (map #(str/split % #"/" 7))
+         (map #(nth % 5))
+         distinct
+         count)))
 
 (defn part2 [input]
   (let [data (parse input)]
