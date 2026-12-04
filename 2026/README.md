@@ -1,6 +1,6 @@
 # Advent of Sonio 2026
 
-Solutions in Clojure, Advent of Code style: one namespace per day, two parts per day.
+Solutions in Clojure, Advent of Code style: one directory per day, two parts per day, run from the REPL.
 
 ## Setup
 
@@ -14,68 +14,50 @@ mise install
 ## Layout
 
 ```
-deps.edn             Clojure 1.12 + a :run alias
-src/aoc/core.clj     Runner: picks the day namespace and feeds it the input
-src/aoc/input.clj    Reads inputs/dayNN.txt
-src/aoc/dayNN.clj    Your code: parse, part1, part2
-inputs/dayNN.txt     Paste each day's puzzle input here
+deps.edn                        Clojure 1.12
+src/aoc/dayNN/solution.clj      Your code: input, parse, part1, part2 (ns aoc.dayNN.solution)
+src/aoc/dayNN/input.txt         Paste the day's puzzle input here
+src/aoc/dayNN/claude-review.md  Claude's review of solution.clj
+src/aoc/dayNN/claude.clj        Claude's rewrite of the solution (ns aoc.dayNN.claude)
 ```
 
-Each `src/aoc/dayNN.clj` gets the whole input file as a string. `part1` and `part2` return the answer, and the runner prints it.
+Each `solution.clj` starts by loading its own input from the classpath:
+
+```clojure
+(def input (slurp (io/resource "aoc/dayNN/input.txt")))
+```
+
+`part1` and `part2` take the input as a string argument and return the answer, so you can also call them on the example from the puzzle text.
 
 ## Running a day
 
+Start an nREPL from the project root, or let Conjure start one when you open a `.clj` file:
+
 ```sh
-clojure -M:run <day> <part> [input-file]
+clojure -M:nrepl
 ```
 
-When you leave out `input-file`, the runner reads `inputs/dayNN.txt`. Pass a path to run against something else, such as the example from the puzzle text.
+The `:nrepl` alias comes from `~/.clojure/deps.edn`. Then, in the day's `solution.clj`, evaluate the buffer and the forms in the `comment` block at the bottom:
 
-| Day | Part 1                   | Part 2                   |
-|-----|--------------------------|--------------------------|
-| 01  | `clojure -M:run 1 1`     | `clojure -M:run 1 2`     |
-| 02  | `clojure -M:run 2 1`     | `clojure -M:run 2 2`     |
-| 03  | `clojure -M:run 3 1`     | `clojure -M:run 3 2`     |
-| 04  | `clojure -M:run 4 1`     | `clojure -M:run 4 2`     |
-| 05  | `clojure -M:run 5 1`     | `clojure -M:run 5 2`     |
-| 06  | `clojure -M:run 6 1`     | `clojure -M:run 6 2`     |
-| 07  | `clojure -M:run 7 1`     | `clojure -M:run 7 2`     |
-| 08  | `clojure -M:run 8 1`     | `clojure -M:run 8 2`     |
-| 09  | `clojure -M:run 9 1`     | `clojure -M:run 9 2`     |
-| 10  | `clojure -M:run 10 1`    | `clojure -M:run 10 2`    |
-| 11  | `clojure -M:run 11 1`    | `clojure -M:run 11 2`    |
-| 12  | `clojure -M:run 12 1`    | `clojure -M:run 12 2`    |
-| 13  | `clojure -M:run 13 1`    | `clojure -M:run 13 2`    |
-| 14  | `clojure -M:run 14 1`    | `clojure -M:run 14 2`    |
-| 15  | `clojure -M:run 15 1`    | `clojure -M:run 15 2`    |
-| 16  | `clojure -M:run 16 1`    | `clojure -M:run 16 2`    |
-| 17  | `clojure -M:run 17 1`    | `clojure -M:run 17 2`    |
-| 18  | `clojure -M:run 18 1`    | `clojure -M:run 18 2`    |
-| 19  | `clojure -M:run 19 1`    | `clojure -M:run 19 2`    |
-| 20  | `clojure -M:run 20 1`    | `clojure -M:run 20 2`    |
-| 21  | `clojure -M:run 21 1`    | `clojure -M:run 21 2`    |
-| 22  | `clojure -M:run 22 1`    | `clojure -M:run 22 2`    |
-| 23  | `clojure -M:run 23 1`    | `clojure -M:run 23 2`    |
-| 24  | `clojure -M:run 24 1`    | `clojure -M:run 24 2`    |
-| 25  | `clojure -M:run 25 1`    | `clojure -M:run 25 2`    |
+```clojure
+(comment
+  (part1 input)
+  (part2 input))
+```
 
-Running against an example input:
+Wrap a call in `time` to see how long it takes, and pass a string to run against the example:
+
+```clojure
+(time (part2 input))
+(part1 "line 1\nline 2")
+```
+
+Without a REPL:
 
 ```sh
-clojure -M:run 1 1 inputs/day01-example.txt
+clojure -M -e "(require 'aoc.day01.solution) (aoc.day01.solution/part1 aoc.day01.solution/input)"
 ```
 
 ## Code review
 
-In Claude Code, `/analyze-solution src/aoc/day01.clj` writes a senior-style review of that file to `reviews/day01.clj.md`.
-
-## REPL
-
-```sh
-clj
-```
-
-```clojure
-(require '[aoc.day01 :as d] '[aoc.input :as in] :reload)
-(d/part1 (in/read-input 1))
-```
+In Claude Code, `/claude-review src/aoc/day01/solution.clj` writes a senior-style review of that file to `src/aoc/day01/claude-review.md`, and a rewrite to `src/aoc/day01/claude.clj`.
