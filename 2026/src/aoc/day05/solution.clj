@@ -17,8 +17,32 @@
        (map :cpu)
        (reduce +)))
 
+(def ^:private units
+  {:cpu {""   1000
+         "m"  1}
+   :mem {"K"  1e3
+         "M"  1e6
+         "G"  1e9
+         "Ki" 1024
+         "Mi" (* 1024 1024)
+         "Gi" (* 1024 1024 1024)}})
+
+(defn- parse-quantity [line resource]
+  (when-let [[_ n unit] (re-find (re-pattern (str (name resource) "=(\\d+(?:\\.\\d+)?)([A-Za-z]*)(?:\\s|$)"))
+                                 line)]
+    (some->> (get-in units [resource unit])
+             (* (parse-double n)))))
+
+(defn- parse-node [line]
+  (let [[_ node _] (str/split line #" " 3)]
+    node))
+
 (defn part2 [input]
-  :todo)
+  (->> (str/split-lines input)
+       (map (fn [line]
+              {:node (parse-node line)
+               :mem (parse-quantity line :mem)}))
+       (apply max-key :mem)))
 
 (comment
   (part1 input)
