@@ -1,0 +1,264 @@
+refactor(dx): drop legacy endpoint
+feat(ui): bump version
+refactor(auth): clean up
+refactor: new report layout
+fix: clean up
+build(core): add metrics
+fix(dx): bump version
+=== release
+perf: handle empty series
+fix(ui): new report layout
+fix(deps): new report layout
+test(helm): fix typo
+=== release
+refactor(core): bump version
+=== release
+docs(auth): bump version
+fix(uplink): add retry
+fix: clean up
+=== release
+ci(ui): clean up
+=== release
+chore(core): clean up
+fix(dicom): fix typo
+fix(core): speed up query
+=== release
+=== release
+ci(ehr): fix typo
+test(dicom): add metrics
+refactor(uplink): new report layout
+build: add metrics
+feat: new report layout
+=== release
+fix: add retry
+fix: new report layout
+build: fix typo
+test(dx): handle empty series
+chore(dx): speed up query
+fix(core): speed up query
+fix(uplink): add retry
+=== release
+Merge branch 'main' into feat/auth
+refactor: new report layout
+=== release
+refactor: add metrics
+feat: clean up
+perf(dicom): add retry
+chore(uplink): new report layout
+build: add metrics
+fix: fix typo
+=== release
+docs: add retry
+docs(dicom): fix typo
+=== release
+=== release
+build(deps): add metrics
+=== release
+fix(ehr): add metrics
+build: drop legacy endpoint
+docs: new report layout
+fix!: add metrics
+=== release
+build: add retry
+=== release
+test(helm): drop legacy endpoint
+chore(dx): add retry
+chore: fix typo
+Merge branch 'main' into feat/ehr
+fix(uplink): bump version
+=== release
+=== release
+docs(core): clean up
+fix(helm): fix typo
+perf(ui): bump version
+perf: speed up query
+feat(dicom): speed up query
+Merge branch 'main' into feat/core
+docs: fix typo
+=== release
+fix(dx): bump version
+ci: add metrics
+test(auth): bump version
+ci(deps): bump version
+=== release
+build(auth): speed up query
+chore(uplink): fix typo
+Merge branch 'main' into feat/ehr
+ci(ehr): clean up
+=== release
+docs(core): add metrics
+test(dx): handle empty series
+=== release
+=== release
+Merge branch 'main' into feat/core
+build(dicom): fix typo
+ci(ehr): clean up
+refactor(core): handle empty series
+Merge branch 'main' into feat/ehr
+=== release
+test: drop legacy endpoint
+=== release
+Merge branch 'main' into feat/ui
+perf(auth): clean up
+test!: bump version
+perf(dicom): fix typo
+refactor: new report layout
+=== release
+fix(uplink): clean up
+feat(uplink): handle empty series
+test: speed up query
+=== release
+ci: clean up
+feat(ehr): handle empty series
+=== release
+fix: drop legacy endpoint
+fix(deps): new report layout
+=== release
+refactor(ui): add retry
+=== release
+perf(uplink): bump version
+ci: clean up
+docs(ehr): handle empty series
+build: handle empty series
+chore(dicom): handle empty series
+fix(helm): drop legacy endpoint
+fix: drop legacy endpoint
+=== release
+=== release
+refactor: drop legacy endpoint
+build(auth): bump version
+fix(core): add retry
+refactor(deps): bump version
+docs(dx)!: drop legacy endpoint
+fix(auth): speed up query
+ci(auth): handle empty series
+ci!: speed up query
+=== release
+=== release
+refactor(uplink): add metrics
+docs(uplink): new report layout
+fix: clean up
+test(uplink): add retry
+Merge branch 'main' into feat/helm
+=== release
+fix: add metrics
+test: bump version
+fix(ui): add retry
+fix(auth): new report layout
+chore(dicom): bump version
+perf(dx): speed up query
+test: drop legacy endpoint
+=== release
+ci: clean up
+fix: drop legacy endpoint
+ci(helm): drop legacy endpoint
+feat: drop legacy endpoint
+chore(dx): handle empty series
+refactor(core): new report layout
+=== release
+Merge branch 'main' into feat/dicom
+fix: clean up
+perf: clean up
+Merge branch 'main' into feat/uplink
+refactor(deps): add retry
+fix(dicom): drop legacy endpoint
+=== release
+perf(core): add metrics
+fix(ehr): bump version
+Merge branch 'main' into feat/helm
+build!: speed up query
+feat(ehr): new report layout
+fix(helm): add retry
+build: add metrics
+build: handle empty series
+=== release
+docs(ehr): drop legacy endpoint
+=== release
+Merge branch 'main' into feat/ui
+docs: clean up
+fix: add retry
+refactor(ui): new report layout
+ci(deps): handle empty series
+=== release
+test: add metrics
+Merge branch 'main' into feat/deps
+fix(uplink): new report layout
+=== release
+feat: bump version
+test: drop legacy endpoint
+refactor: add metrics
+=== release
+=== release
+refactor: drop legacy endpoint
+Merge branch 'main' into feat/core
+perf(core): drop legacy endpoint
+=== release
+docs(dx): add metrics
+fix(dx): fix typo
+=== release
+fix: add retry
+fix: new report layout
+=== release
+Merge branch 'main' into feat/dx
+refactor(helm)!: bump version
+docs: add retry
+=== release
+docs(auth): speed up query
+=== release
+test: drop legacy endpoint
+chore: bump version
+ci(core): add metrics
+docs: handle empty series
+fix(ehr): add metrics
+feat(helm): drop legacy endpoint
+=== release
+fix(ui): add retry
+=== release
+=== release
+=== release
+chore(ui): handle empty series
+Merge branch 'main' into feat/dx
+refactor(uplink)!: add metrics
+refactor: drop legacy endpoint
+test(ehr): new report layout
+chore(ehr): speed up query
+ci(dicom): new report layout
+test(dicom): handle empty series
+=== release
+build: speed up query
+feat(ehr): add metrics
+build(ehr): new report layout
+refactor(core): add metrics
+fix: add metrics
+chore(auth): add retry
+test: drop legacy endpoint
+=== release
+build(ui): speed up query
+Merge branch 'main' into feat/ehr
+fix: new report layout
+feat(auth): add metrics
+chore(deps): handle empty series
+feat(helm): handle empty series
+docs(helm): new report layout
+=== release
+Merge branch 'main' into feat/ui
+refactor(ehr): add metrics
+Merge branch 'main' into feat/uplink
+chore(dicom): bump version
+test(uplink): add retry
+refactor(dicom): bump version
+ci(auth): add retry
+=== release
+refactor: add metrics
+Merge branch 'main' into feat/ehr
+=== release
+test: clean up
+docs(dx)!: fix typo
+ci: drop legacy endpoint
+=== release
+fix(dx): clean up
+fix: fix typo
+perf(dx): bump version
+ci: drop legacy endpoint
+perf(uplink): speed up query
+=== release
