@@ -1,0 +1,500 @@
+# module.datadog_monitors.module.dns["c71f"].aws_kms_key.edge_42 will be destroyed
+# module.mllp_gateway.module.dns.aws_s3_bucket.edge_96 will be created
+# module.uplink.aws_security_group.main_24 will be updated in-place
+# module.postgres_roles.module.iam.datadog_monitor.logs_44 will be updated in-place
+# module.github_runner.aws_iam_policy.main_74 will be created
+# module.github_runner.aws_route53_record.this_52 must be replaced
+# module.argocd.aws_instance.main_60 will be updated in-place
+# module.argocd.aws_route53_record.main_12 will be created
+# module.vpn.module.sg.aws_kms_key.this_4 will be created
+# module.github_runner.aws_s3_bucket.this_99 will be created
+# module.uplink.aws_instance.logs_88 will be created
+# module.vpn.module.dns.aws_iam_policy.this_71 will be updated in-place
+# module.mllp_gateway.aws_security_group.this_69 will be created
+# module.backup_plan.aws_security_group.this_55 will be created
+# module.argocd.datadog_monitor.this_19 will be updated in-place
+# module.waf.aws_s3_bucket.edge_10 will be created
+# module.vpn.aws_lambda_function.this_59 will be updated in-place
+# module.vpn.module.kms.aws_security_group.logs_19 will be updated in-place
+# module.backup_plan.aws_route53_record.main_86 must be replaced
+# aws_lambda_function.logs_65 must be replaced
+# module.datadog_monitors.aws_kms_key.logs_93 will be destroyed
+# module.datadog_monitors.aws_security_group.edge_17 will be created
+# module.postgres_roles.module.iam.aws_lambda_function.this_46 will be updated in-place
+# module.backup_plan.module.kms.aws_instance.main_80 will be created
+# aws_lambda_function.edge_74 must be replaced
+# module.waf.aws_s3_bucket.edge_90 will be created
+# module.vpn.module.kms.datadog_monitor.edge_95 will be updated in-place
+# module.mllp_gateway.module.sg.aws_route53_record.this_50 will be updated in-place
+# module.argocd.module.dns["55e0"].aws_security_group.this_63 must be replaced
+# module.backup_plan.module.iam.aws_instance.this_60 must be replaced
+# module.mllp_gateway.aws_iam_role.main_86 will be updated in-place
+# module.postgres_roles.module.sg.aws_s3_bucket.edge_60 will be updated in-place
+# module.s3_archive.module.iam.aws_iam_policy.edge_49 will be created
+# module.backup_plan.module.sg.aws_instance.logs_60 will be created
+# aws_iam_policy.main_62 will be created
+# module.mllp_gateway.datadog_monitor.main_66 will be updated in-place
+# module.uplink.module.dns.aws_security_group.main_94 must be replaced
+# module.mllp_gateway.aws_route53_record.logs_61 will be destroyed
+# module.s3_archive.aws_s3_bucket.this_17 will be created
+# module.s3_archive.module.sg.aws_iam_policy.edge_75 must be replaced
+# module.uplink.module.kms.aws_iam_policy.main_99 will be destroyed
+# module.argocd.module.kms.datadog_monitor.logs_80 must be replaced
+# module.postgres_roles.module.sg["7d0c"].aws_instance.main_7 will be created
+# module.s3_archive.module.dns.aws_kms_key.main_32 will be created
+# module.vpn.aws_iam_role.main_97 will be created
+# module.waf.module.dns.aws_security_group.logs_65 will be updated in-place
+# module.vpn.datadog_monitor.edge_16 will be updated in-place
+# module.backup_plan.module.sg.aws_security_group.edge_64 must be replaced
+# module.github_runner.module.iam.datadog_monitor.this_40 will be updated in-place
+# module.s3_archive.module.iam["6da7"].aws_iam_policy.this_49 will be updated in-place
+# module.mllp_gateway.aws_route53_record.logs_82 will be created
+# module.vpn.module.sg.aws_iam_policy.edge_77 must be replaced
+# module.uplink.aws_lambda_function.logs_62 must be replaced
+# module.uplink.datadog_monitor.this_11 will be created
+# module.mllp_gateway.aws_iam_policy.logs_99 will be destroyed
+# module.uplink.datadog_monitor.edge_70 will be created
+# module.datadog_monitors.module.sg.aws_s3_bucket.logs_45 will be destroyed
+# module.argocd.module.kms.aws_iam_policy.main_85 will be created
+# module.mllp_gateway.aws_kms_key.this_65 will be destroyed
+# module.postgres_roles.module.iam["58d9"].aws_iam_policy.this_7 will be created
+# module.vpn.aws_instance.logs_17 will be destroyed
+# module.uplink.aws_iam_role.logs_84 will be created
+# module.argocd.module.iam["f013"].aws_kms_key.this_33 will be updated in-place
+# module.uplink.aws_security_group.logs_96 will be destroyed
+# module.mllp_gateway.module.kms.aws_kms_key.main_5 will be destroyed
+# module.backup_plan.aws_iam_policy.main_6 will be created
+# module.argocd.module.iam.aws_iam_role.this_12 will be destroyed
+# module.postgres_roles.module.dns.aws_iam_role.edge_41 will be updated in-place
+# module.github_runner.aws_route53_record.main_1 must be replaced
+# module.argocd.module.iam.aws_s3_bucket.main_69 will be created
+# aws_s3_bucket.edge_78 will be destroyed
+# module.github_runner.module.dns.aws_iam_policy.this_90 will be updated in-place
+# module.mllp_gateway.aws_instance.main_3 will be updated in-place
+# module.uplink.aws_security_group.edge_36 will be created
+# module.s3_archive.module.sg.aws_route53_record.main_17 will be updated in-place
+# module.s3_archive.module.sg["7f6f"].aws_kms_key.edge_1 will be created
+# module.mllp_gateway.module.dns.aws_s3_bucket.this_34 will be destroyed
+# module.github_runner.aws_route53_record.logs_84 will be updated in-place
+# module.postgres_roles.datadog_monitor.this_24 will be destroyed
+# module.github_runner.aws_security_group.this_40 will be updated in-place
+# module.postgres_roles.aws_s3_bucket.this_3 will be destroyed
+# module.waf.module.sg.aws_route53_record.logs_95 will be updated in-place
+# module.backup_plan.module.iam.aws_instance.logs_27 will be updated in-place
+# module.datadog_monitors.aws_security_group.edge_70 will be destroyed
+# module.mllp_gateway.aws_route53_record.edge_86 will be updated in-place
+# module.github_runner.module.sg.aws_kms_key.edge_40 must be replaced
+# module.mllp_gateway.aws_iam_role.edge_44 will be updated in-place
+# module.mllp_gateway.module.sg.aws_security_group.main_12 will be updated in-place
+# module.github_runner.module.dns["4259"].aws_security_group.main_45 will be created
+# module.datadog_monitors.module.sg["2379"].aws_lambda_function.edge_43 will be updated in-place
+# aws_s3_bucket.main_23 will be updated in-place
+# module.waf.module.iam["de90"].aws_kms_key.edge_44 must be replaced
+# module.mllp_gateway.datadog_monitor.main_96 will be updated in-place
+# module.argocd.aws_instance.main_57 will be created
+# module.mllp_gateway.module.dns.aws_s3_bucket.main_23 must be replaced
+# module.s3_archive.module.sg.aws_lambda_function.this_62 will be updated in-place
+# module.uplink.module.sg["487e"].aws_security_group.main_92 will be created
+# module.datadog_monitors.module.dns["de0e"].aws_security_group.this_73 will be updated in-place
+# module.vpn.module.dns["45d4"].aws_iam_policy.logs_48 will be created
+# module.waf.aws_iam_role.this_33 will be updated in-place
+# module.github_runner.datadog_monitor.this_46 must be replaced
+# aws_s3_bucket.logs_90 will be created
+# module.argocd.module.iam.aws_s3_bucket.main_46 will be destroyed
+# module.github_runner.module.iam.aws_instance.this_72 will be updated in-place
+# module.uplink.module.kms.aws_iam_policy.edge_42 will be updated in-place
+# module.mllp_gateway.module.iam["bb85"].aws_lambda_function.this_57 will be created
+# module.uplink.aws_s3_bucket.logs_95 will be created
+# module.backup_plan.module.iam["0ece"].aws_kms_key.logs_11 will be updated in-place
+# module.s3_archive.datadog_monitor.this_11 will be created
+# module.postgres_roles.aws_security_group.main_9 will be created
+# module.github_runner.module.sg.aws_instance.logs_2 will be updated in-place
+# aws_kms_key.main_62 will be updated in-place
+# module.datadog_monitors.module.iam.aws_instance.edge_81 will be updated in-place
+# module.backup_plan.aws_instance.edge_36 will be created
+# module.waf.aws_iam_role.logs_26 will be updated in-place
+# module.vpn.aws_kms_key.logs_18 will be updated in-place
+# module.backup_plan.module.iam["4463"].aws_route53_record.this_54 must be replaced
+# module.s3_archive.aws_iam_policy.this_69 must be replaced
+# module.github_runner.aws_instance.this_78 will be destroyed
+# module.github_runner.aws_kms_key.edge_7 must be replaced
+# module.datadog_monitors.module.iam["608a"].aws_iam_role.logs_6 must be replaced
+# module.mllp_gateway.datadog_monitor.main_59 will be created
+# module.waf.aws_security_group.this_24 will be created
+# module.mllp_gateway.aws_iam_policy.edge_55 will be destroyed
+# module.github_runner.module.dns["390e"].aws_iam_role.edge_96 will be updated in-place
+# module.mllp_gateway.aws_instance.this_88 will be created
+# module.postgres_roles.aws_iam_policy.edge_69 must be replaced
+# aws_kms_key.this_63 will be created
+# module.github_runner.module.kms["aa2c"].aws_s3_bucket.logs_11 will be destroyed
+# module.postgres_roles.module.sg.aws_security_group.logs_81 will be created
+# module.github_runner.aws_kms_key.edge_25 will be created
+# module.vpn.module.dns.aws_iam_policy.main_39 will be destroyed
+# module.vpn.aws_s3_bucket.edge_89 will be updated in-place
+# module.waf.aws_kms_key.edge_3 will be destroyed
+# aws_kms_key.logs_62 will be created
+# module.waf.datadog_monitor.edge_85 will be updated in-place
+# module.uplink.module.iam["3985"].aws_security_group.logs_25 will be updated in-place
+# module.vpn.module.kms["b360"].aws_kms_key.this_12 will be destroyed
+# module.github_runner.module.dns["da3b"].aws_lambda_function.logs_46 will be updated in-place
+# module.datadog_monitors.aws_instance.main_35 will be destroyed
+# module.argocd.aws_kms_key.main_37 will be created
+# module.mllp_gateway.module.kms.aws_iam_role.logs_19 will be created
+# module.waf.aws_security_group.edge_72 will be updated in-place
+# module.mllp_gateway.module.dns.aws_lambda_function.logs_98 will be updated in-place
+# aws_kms_key.main_72 will be destroyed
+# module.mllp_gateway.aws_instance.edge_63 will be updated in-place
+# module.waf.module.dns.aws_iam_policy.edge_84 will be destroyed
+# module.vpn.aws_security_group.logs_94 will be created
+# module.datadog_monitors.aws_iam_role.this_76 will be created
+# module.postgres_roles.aws_kms_key.logs_54 will be created
+# module.argocd.aws_instance.edge_85 will be created
+# module.backup_plan.aws_iam_role.edge_24 must be replaced
+# module.argocd.module.iam.aws_instance.main_71 will be created
+# module.vpn.aws_s3_bucket.this_46 will be created
+# module.github_runner.module.kms["979d"].datadog_monitor.this_3 will be created
+# module.vpn.module.kms.aws_iam_policy.logs_80 must be replaced
+# module.vpn.module.kms.aws_route53_record.main_37 must be replaced
+# module.mllp_gateway.module.kms.aws_instance.edge_75 will be created
+# module.vpn.module.sg.aws_iam_policy.logs_24 will be created
+# module.postgres_roles.module.dns["272e"].aws_lambda_function.edge_29 must be replaced
+# module.datadog_monitors.aws_security_group.edge_79 will be created
+# module.datadog_monitors.aws_route53_record.logs_92 will be updated in-place
+# module.uplink.module.sg["2789"].datadog_monitor.this_4 will be created
+# aws_security_group.main_64 must be replaced
+# module.argocd.aws_route53_record.main_22 will be updated in-place
+# module.backup_plan.module.iam["906d"].aws_iam_policy.logs_53 will be updated in-place
+# module.uplink.aws_instance.this_72 will be destroyed
+# module.datadog_monitors.aws_security_group.edge_93 must be replaced
+# aws_kms_key.edge_74 will be created
+# module.datadog_monitors.aws_iam_role.main_94 must be replaced
+# module.vpn.aws_security_group.logs_55 will be updated in-place
+# module.postgres_roles.module.dns.aws_kms_key.main_93 must be replaced
+# module.vpn.aws_iam_role.logs_85 will be updated in-place
+# module.datadog_monitors.module.dns.aws_instance.main_47 will be created
+# module.github_runner.aws_iam_role.edge_49 will be updated in-place
+# module.vpn.module.sg["cdff"].aws_instance.this_64 will be updated in-place
+# module.postgres_roles.module.dns["c212"].aws_route53_record.edge_55 must be replaced
+# module.waf.module.iam["0584"].aws_route53_record.main_60 will be updated in-place
+# module.backup_plan.module.kms["832c"].aws_iam_role.main_51 will be created
+# module.datadog_monitors.module.dns.aws_lambda_function.main_38 will be destroyed
+# module.vpn.module.iam.datadog_monitor.main_92 will be destroyed
+# module.argocd.module.dns.datadog_monitor.this_46 will be destroyed
+# module.waf.aws_route53_record.this_16 will be created
+# module.mllp_gateway.module.sg.aws_iam_role.main_73 will be destroyed
+# module.mllp_gateway.datadog_monitor.main_74 must be replaced
+# module.postgres_roles.aws_kms_key.this_62 will be created
+# module.mllp_gateway.module.kms.datadog_monitor.this_55 will be created
+# module.datadog_monitors.aws_iam_role.logs_87 must be replaced
+# module.datadog_monitors.module.kms["6a08"].aws_lambda_function.main_52 must be replaced
+# module.vpn.aws_s3_bucket.logs_93 will be created
+# module.backup_plan.module.sg.datadog_monitor.this_65 will be destroyed
+# module.mllp_gateway.aws_route53_record.main_9 will be updated in-place
+# module.mllp_gateway.aws_s3_bucket.edge_64 will be updated in-place
+# module.github_runner.aws_iam_role.edge_3 will be updated in-place
+# module.waf.aws_iam_role.main_19 will be updated in-place
+# module.backup_plan.module.sg.aws_security_group.edge_83 will be destroyed
+# module.backup_plan.aws_instance.logs_69 must be replaced
+# module.datadog_monitors.aws_security_group.main_15 will be updated in-place
+# module.github_runner.aws_s3_bucket.logs_91 will be destroyed
+# module.datadog_monitors.module.kms.aws_security_group.this_32 will be destroyed
+# module.vpn.aws_security_group.logs_61 will be created
+# module.datadog_monitors.module.sg["9bb6"].aws_security_group.logs_1 will be updated in-place
+# module.s3_archive.aws_iam_policy.this_8 will be destroyed
+# module.s3_archive.module.kms.aws_instance.main_59 will be updated in-place
+# module.backup_plan.aws_iam_role.logs_91 will be created
+# module.datadog_monitors.module.kms.aws_security_group.this_63 will be created
+# module.uplink.aws_iam_policy.this_26 must be replaced
+# module.waf.aws_iam_role.edge_98 will be created
+# module.argocd.aws_lambda_function.edge_51 will be updated in-place
+# module.argocd.aws_kms_key.main_81 will be destroyed
+# module.mllp_gateway.aws_s3_bucket.this_21 will be updated in-place
+# module.backup_plan.module.iam.aws_kms_key.logs_60 will be updated in-place
+# module.postgres_roles.aws_instance.logs_45 must be replaced
+# module.vpn.aws_iam_role.logs_22 will be created
+# module.mllp_gateway.aws_s3_bucket.edge_36 will be updated in-place
+# module.postgres_roles.aws_instance.this_79 must be replaced
+# module.uplink.module.dns["7da5"].aws_kms_key.edge_96 will be created
+# aws_security_group.logs_58 will be created
+# module.waf.module.dns.aws_route53_record.main_70 will be destroyed
+# aws_kms_key.this_7 will be created
+# module.uplink.module.iam["1de4"].aws_route53_record.logs_16 will be created
+# module.waf.module.sg.datadog_monitor.main_93 will be updated in-place
+# module.postgres_roles.aws_route53_record.edge_66 will be updated in-place
+# module.postgres_roles.aws_iam_policy.logs_52 will be created
+# module.uplink.module.iam["2cbc"].aws_route53_record.edge_1 will be created
+# module.github_runner.aws_lambda_function.this_51 will be updated in-place
+# module.postgres_roles.module.dns["53e7"].aws_kms_key.this_90 will be updated in-place
+# module.argocd.aws_iam_policy.logs_43 will be created
+# aws_route53_record.main_47 will be updated in-place
+# module.argocd.aws_instance.this_49 will be updated in-place
+# module.s3_archive.aws_security_group.main_53 will be destroyed
+# module.mllp_gateway.aws_route53_record.edge_57 must be replaced
+# module.uplink.module.iam["f4cb"].aws_route53_record.this_57 will be updated in-place
+# module.datadog_monitors.aws_lambda_function.logs_41 will be updated in-place
+# module.backup_plan.module.iam.aws_instance.main_89 must be replaced
+# module.vpn.module.iam.aws_route53_record.main_90 will be destroyed
+# module.backup_plan.aws_instance.main_84 will be updated in-place
+# module.waf.aws_s3_bucket.logs_11 will be created
+# module.s3_archive.module.iam.aws_route53_record.main_15 must be replaced
+# module.vpn.module.iam.aws_lambda_function.logs_22 will be created
+# module.vpn.module.sg["7459"].aws_instance.this_23 must be replaced
+# module.waf.aws_instance.edge_81 will be updated in-place
+# module.uplink.aws_lambda_function.this_52 will be destroyed
+# module.datadog_monitors.module.dns.aws_instance.this_99 will be destroyed
+# module.github_runner.module.kms.aws_route53_record.this_92 will be destroyed
+# module.mllp_gateway.module.dns.aws_lambda_function.edge_58 will be created
+# module.datadog_monitors.module.iam.aws_kms_key.logs_4 will be updated in-place
+# module.backup_plan.aws_iam_role.main_45 will be destroyed
+# module.github_runner.module.iam["0f91"].aws_iam_policy.this_3 will be created
+# module.mllp_gateway.module.kms.aws_iam_policy.edge_75 will be created
+# module.datadog_monitors.aws_kms_key.logs_8 will be updated in-place
+# module.s3_archive.module.sg.aws_security_group.main_54 will be destroyed
+# module.postgres_roles.aws_route53_record.main_72 will be destroyed
+# module.waf.aws_lambda_function.edge_66 will be destroyed
+# module.github_runner.module.kms["98be"].aws_s3_bucket.logs_25 will be created
+# module.uplink.module.sg.aws_route53_record.this_1 will be created
+# module.datadog_monitors.datadog_monitor.main_33 will be updated in-place
+# module.postgres_roles.module.kms["5e1c"].aws_route53_record.logs_95 will be updated in-place
+# module.github_runner.module.dns.aws_route53_record.this_67 must be replaced
+# module.vpn.aws_s3_bucket.this_28 will be updated in-place
+# module.s3_archive.datadog_monitor.main_15 will be created
+# module.mllp_gateway.module.dns["f49e"].datadog_monitor.main_84 must be replaced
+# aws_route53_record.logs_58 will be updated in-place
+# module.github_runner.aws_route53_record.logs_69 will be created
+# aws_lambda_function.this_12 must be replaced
+# module.postgres_roles.module.dns["38ce"].aws_iam_policy.edge_9 will be destroyed
+# module.backup_plan.aws_security_group.main_27 must be replaced
+# module.github_runner.aws_route53_record.logs_67 will be updated in-place
+# module.mllp_gateway.aws_s3_bucket.main_93 will be updated in-place
+# aws_kms_key.this_92 will be updated in-place
+# module.postgres_roles.aws_instance.logs_47 must be replaced
+# module.vpn.aws_route53_record.edge_37 will be updated in-place
+# module.waf.aws_kms_key.this_30 will be created
+# module.vpn.aws_instance.this_90 will be updated in-place
+# module.postgres_roles.module.dns.aws_kms_key.main_5 will be destroyed
+# module.argocd.aws_security_group.edge_88 will be created
+# aws_kms_key.edge_99 will be destroyed
+# module.postgres_roles.aws_iam_role.edge_87 will be created
+# module.backup_plan.module.sg.aws_iam_role.main_92 will be updated in-place
+# module.uplink.aws_s3_bucket.edge_57 will be updated in-place
+# module.datadog_monitors.aws_iam_role.edge_50 will be destroyed
+# module.mllp_gateway.module.kms["b078"].datadog_monitor.this_87 will be created
+# module.github_runner.module.kms.aws_iam_policy.logs_46 must be replaced
+# module.datadog_monitors.module.dns["9bd9"].aws_iam_role.this_81 will be updated in-place
+# module.datadog_monitors.aws_iam_role.main_98 will be destroyed
+# module.mllp_gateway.module.dns["347e"].datadog_monitor.logs_80 must be replaced
+# module.mllp_gateway.module.sg["6737"].aws_security_group.edge_46 will be created
+# module.uplink.aws_security_group.this_89 will be destroyed
+# module.backup_plan.aws_security_group.edge_24 will be created
+# module.vpn.module.iam.aws_iam_policy.main_11 will be destroyed
+# module.s3_archive.aws_lambda_function.this_48 will be created
+# module.vpn.aws_s3_bucket.edge_66 will be updated in-place
+# module.uplink.module.iam.aws_security_group.this_13 must be replaced
+# module.mllp_gateway.aws_iam_policy.edge_17 will be created
+# module.s3_archive.module.sg.aws_route53_record.logs_33 must be replaced
+# module.uplink.aws_instance.logs_14 will be updated in-place
+# module.postgres_roles.aws_lambda_function.logs_38 will be destroyed
+# module.github_runner.aws_s3_bucket.logs_7 will be created
+# module.postgres_roles.aws_instance.main_34 must be replaced
+# module.waf.module.kms["ed9b"].aws_s3_bucket.edge_13 must be replaced
+# module.github_runner.aws_instance.main_55 will be updated in-place
+# module.vpn.aws_iam_role.edge_29 will be created
+# module.argocd.aws_lambda_function.logs_89 will be updated in-place
+# module.mllp_gateway.aws_security_group.logs_57 will be updated in-place
+# module.vpn.module.dns.aws_iam_policy.logs_87 will be created
+# aws_route53_record.main_71 will be updated in-place
+# module.uplink.module.dns.aws_instance.logs_1 will be created
+# module.vpn.datadog_monitor.this_51 will be created
+# module.datadog_monitors.module.sg.aws_iam_role.this_77 will be destroyed
+# module.github_runner.module.dns.datadog_monitor.main_32 will be created
+# module.datadog_monitors.aws_s3_bucket.logs_18 must be replaced
+# aws_route53_record.this_85 will be updated in-place
+# module.s3_archive.module.dns.aws_iam_role.edge_68 will be updated in-place
+# module.datadog_monitors.aws_route53_record.main_69 will be created
+# module.datadog_monitors.aws_instance.logs_79 must be replaced
+# aws_iam_role.this_63 will be updated in-place
+# module.s3_archive.datadog_monitor.this_72 will be destroyed
+# module.vpn.aws_iam_policy.edge_55 will be updated in-place
+# module.argocd.aws_s3_bucket.logs_35 will be updated in-place
+# module.vpn.datadog_monitor.edge_46 will be updated in-place
+# module.github_runner.aws_iam_role.this_7 will be updated in-place
+# module.backup_plan.module.iam["e267"].aws_iam_policy.this_66 will be updated in-place
+# module.postgres_roles.aws_security_group.edge_67 will be created
+# module.postgres_roles.aws_instance.main_75 must be replaced
+# module.vpn.module.sg.aws_instance.edge_30 will be created
+# module.backup_plan.aws_route53_record.logs_94 must be replaced
+# module.waf.aws_kms_key.main_91 will be updated in-place
+# module.vpn.module.kms["b436"].aws_kms_key.main_82 must be replaced
+# module.vpn.aws_iam_role.main_27 will be created
+# module.mllp_gateway.aws_iam_role.this_19 will be updated in-place
+# module.s3_archive.aws_lambda_function.this_55 must be replaced
+# module.waf.module.iam.aws_iam_role.logs_35 will be destroyed
+# module.github_runner.module.iam.aws_security_group.main_18 will be destroyed
+# module.datadog_monitors.module.iam.datadog_monitor.logs_45 must be replaced
+# module.argocd.aws_lambda_function.main_84 will be updated in-place
+# module.mllp_gateway.module.dns["66f9"].aws_security_group.logs_74 will be updated in-place
+# module.mllp_gateway.aws_route53_record.main_97 will be destroyed
+# aws_security_group.this_12 will be created
+# module.waf.module.iam.aws_lambda_function.logs_64 will be updated in-place
+# module.github_runner.aws_route53_record.logs_56 must be replaced
+# module.waf.aws_iam_role.logs_36 must be replaced
+# module.mllp_gateway.aws_iam_role.this_7 will be updated in-place
+# module.backup_plan.aws_lambda_function.edge_56 will be created
+# module.uplink.aws_lambda_function.this_41 will be updated in-place
+# module.github_runner.aws_instance.logs_23 will be updated in-place
+# module.datadog_monitors.module.iam["20e8"].datadog_monitor.main_46 will be updated in-place
+# module.github_runner.aws_iam_policy.main_65 will be created
+# module.postgres_roles.aws_security_group.main_26 will be created
+# module.s3_archive.aws_iam_policy.this_64 will be created
+# module.vpn.datadog_monitor.edge_35 will be created
+# module.github_runner.aws_instance.edge_97 will be destroyed
+# module.mllp_gateway.aws_route53_record.main_8 will be updated in-place
+# module.postgres_roles.module.dns.aws_instance.edge_22 will be destroyed
+# module.s3_archive.aws_security_group.main_15 will be destroyed
+# module.datadog_monitors.aws_instance.this_22 will be created
+# module.datadog_monitors.aws_route53_record.main_77 must be replaced
+# module.github_runner.aws_s3_bucket.main_44 will be destroyed
+# module.vpn.module.iam.aws_instance.edge_44 will be destroyed
+# module.backup_plan.aws_security_group.main_58 will be created
+# module.uplink.aws_lambda_function.this_99 will be updated in-place
+# module.backup_plan.aws_lambda_function.main_37 will be updated in-place
+# module.s3_archive.aws_instance.logs_40 will be destroyed
+# module.argocd.module.sg.aws_instance.edge_71 will be created
+# module.datadog_monitors.aws_lambda_function.logs_14 must be replaced
+# module.s3_archive.aws_iam_role.edge_94 will be destroyed
+# module.datadog_monitors.module.iam.aws_lambda_function.this_53 will be destroyed
+# module.github_runner.aws_instance.logs_70 will be created
+# module.waf.module.kms["7018"].aws_lambda_function.logs_57 will be updated in-place
+# module.github_runner.aws_s3_bucket.logs_51 will be created
+# module.waf.module.sg["7154"].aws_lambda_function.main_99 will be created
+# module.postgres_roles.aws_route53_record.logs_44 will be destroyed
+# module.postgres_roles.module.sg.aws_s3_bucket.edge_24 will be updated in-place
+# module.mllp_gateway.module.iam.aws_kms_key.this_83 must be replaced
+# module.backup_plan.aws_security_group.logs_21 will be updated in-place
+# module.waf.aws_lambda_function.this_51 must be replaced
+# module.mllp_gateway.aws_iam_role.this_22 will be updated in-place
+# module.vpn.module.sg["4958"].datadog_monitor.logs_99 will be updated in-place
+# module.vpn.aws_iam_policy.main_46 will be destroyed
+# module.s3_archive.module.sg.aws_iam_policy.logs_37 will be updated in-place
+# module.github_runner.datadog_monitor.this_53 will be destroyed
+# module.backup_plan.module.kms.aws_security_group.edge_27 will be updated in-place
+# module.uplink.aws_route53_record.this_11 must be replaced
+# module.mllp_gateway.datadog_monitor.main_94 will be created
+# module.datadog_monitors.module.dns.aws_security_group.edge_35 will be created
+# module.vpn.aws_route53_record.edge_63 will be updated in-place
+# module.argocd.module.dns["573c"].aws_security_group.edge_28 will be updated in-place
+# module.postgres_roles.module.dns.aws_iam_policy.main_55 will be created
+# module.github_runner.aws_kms_key.main_47 will be created
+# module.mllp_gateway.aws_s3_bucket.this_74 will be created
+# module.backup_plan.aws_lambda_function.this_65 will be updated in-place
+# module.vpn.datadog_monitor.logs_72 will be updated in-place
+# module.datadog_monitors.aws_route53_record.logs_37 will be created
+# module.mllp_gateway.module.sg.aws_instance.main_13 will be updated in-place
+# module.argocd.module.kms.aws_instance.logs_76 must be replaced
+# module.argocd.module.dns.aws_instance.edge_58 will be created
+# aws_kms_key.edge_2 must be replaced
+# module.mllp_gateway.module.iam.aws_security_group.this_59 will be destroyed
+# aws_iam_policy.logs_53 will be created
+# module.waf.aws_s3_bucket.this_84 will be created
+# module.postgres_roles.aws_instance.edge_11 will be updated in-place
+# module.github_runner.aws_route53_record.this_69 will be created
+# module.github_runner.aws_iam_policy.this_27 will be destroyed
+# aws_lambda_function.logs_9 will be destroyed
+# module.github_runner.aws_s3_bucket.edge_78 must be replaced
+# module.argocd.aws_security_group.edge_21 will be created
+# module.waf.aws_route53_record.logs_51 will be updated in-place
+# module.datadog_monitors.aws_route53_record.main_19 must be replaced
+# module.backup_plan.module.kms.aws_route53_record.logs_90 will be created
+# module.argocd.module.dns.aws_lambda_function.logs_25 will be created
+# module.s3_archive.aws_iam_policy.this_92 will be updated in-place
+# module.argocd.module.dns.aws_kms_key.this_13 will be created
+# module.datadog_monitors.aws_lambda_function.logs_11 must be replaced
+# module.uplink.module.iam["77d4"].aws_s3_bucket.main_99 must be replaced
+# module.argocd.aws_route53_record.main_93 must be replaced
+# module.backup_plan.aws_instance.edge_73 will be created
+# aws_kms_key.logs_69 will be updated in-place
+# module.datadog_monitors.aws_instance.this_89 will be created
+# module.uplink.module.sg.aws_security_group.this_66 will be updated in-place
+# module.waf.module.iam.aws_lambda_function.logs_37 will be destroyed
+# module.datadog_monitors.datadog_monitor.logs_20 will be destroyed
+# module.datadog_monitors.datadog_monitor.logs_91 must be replaced
+# module.argocd.aws_lambda_function.logs_52 must be replaced
+# module.datadog_monitors.module.iam["cce7"].aws_lambda_function.edge_3 must be replaced
+# module.github_runner.module.kms["48aa"].aws_kms_key.main_30 will be updated in-place
+# module.postgres_roles.module.iam.aws_s3_bucket.this_53 will be created
+# module.mllp_gateway.datadog_monitor.this_96 will be updated in-place
+# module.s3_archive.aws_iam_role.logs_13 must be replaced
+# module.s3_archive.aws_route53_record.edge_91 will be updated in-place
+# module.postgres_roles.module.iam.aws_instance.main_23 must be replaced
+# module.github_runner.datadog_monitor.this_56 must be replaced
+# module.vpn.module.iam.datadog_monitor.this_68 must be replaced
+# module.vpn.aws_iam_role.edge_29 will be updated in-place
+# aws_kms_key.main_76 will be created
+# module.vpn.module.iam.aws_security_group.this_55 will be destroyed
+# module.mllp_gateway.module.sg.aws_kms_key.edge_16 will be updated in-place
+# module.postgres_roles.module.dns.aws_security_group.logs_87 will be updated in-place
+# module.datadog_monitors.module.kms.aws_s3_bucket.edge_15 will be updated in-place
+# module.argocd.aws_lambda_function.this_34 must be replaced
+# module.waf.aws_instance.this_80 will be destroyed
+# aws_s3_bucket.edge_53 must be replaced
+# module.uplink.module.iam["7405"].datadog_monitor.logs_55 will be created
+# module.postgres_roles.module.sg["f5cd"].aws_route53_record.logs_96 will be destroyed
+# module.argocd.aws_security_group.logs_5 must be replaced
+# module.argocd.module.iam.datadog_monitor.this_24 will be updated in-place
+# module.vpn.aws_s3_bucket.edge_64 will be destroyed
+# module.waf.aws_kms_key.logs_23 will be created
+# module.postgres_roles.aws_instance.main_1 will be created
+# module.postgres_roles.datadog_monitor.this_65 will be updated in-place
+# module.postgres_roles.module.kms.aws_iam_policy.edge_99 will be destroyed
+# module.vpn.module.sg.datadog_monitor.edge_9 will be updated in-place
+# module.argocd.module.dns.aws_iam_policy.this_72 must be replaced
+# module.postgres_roles.module.kms["21cf"].aws_lambda_function.this_72 will be updated in-place
+# module.datadog_monitors.aws_kms_key.this_6 will be updated in-place
+# module.argocd.module.dns.datadog_monitor.this_32 will be updated in-place
+# module.uplink.aws_route53_record.edge_46 will be updated in-place
+# module.waf.module.dns["22a5"].aws_s3_bucket.main_21 must be replaced
+# module.waf.aws_iam_policy.edge_43 will be created
+# module.backup_plan.aws_iam_policy.main_8 will be destroyed
+# aws_iam_role.edge_32 must be replaced
+# module.argocd.aws_iam_policy.main_50 will be created
+# module.argocd.aws_s3_bucket.edge_49 will be updated in-place
+# module.mllp_gateway.module.iam.datadog_monitor.main_31 will be updated in-place
+# module.postgres_roles.module.iam["e6b3"].datadog_monitor.logs_1 will be updated in-place
+# module.waf.aws_instance.edge_5 will be created
+# module.backup_plan.module.kms["202b"].aws_iam_policy.logs_3 will be created
+# module.github_runner.aws_s3_bucket.main_88 must be replaced
+# module.uplink.aws_instance.main_97 will be destroyed
+# module.uplink.module.iam["caef"].aws_security_group.edge_63 will be created
+# module.postgres_roles.aws_security_group.main_12 will be updated in-place
+# module.argocd.aws_s3_bucket.this_41 will be created
+# module.uplink.aws_instance.main_94 will be updated in-place
+# module.backup_plan.module.iam.datadog_monitor.logs_77 will be updated in-place
+# module.github_runner.aws_s3_bucket.logs_67 will be created
+# module.argocd.module.iam.aws_iam_role.logs_79 must be replaced
+# module.vpn.aws_s3_bucket.edge_23 will be updated in-place
+# module.github_runner.module.iam.aws_kms_key.main_5 will be destroyed
+# module.vpn.aws_kms_key.logs_52 will be destroyed
+# module.datadog_monitors.datadog_monitor.this_43 will be updated in-place
+# module.argocd.aws_lambda_function.main_91 will be created
+# module.backup_plan.module.sg.aws_route53_record.logs_94 will be destroyed
+# module.s3_archive.aws_lambda_function.logs_95 will be updated in-place
+# module.argocd.datadog_monitor.this_97 will be created
+# module.vpn.aws_lambda_function.this_62 will be updated in-place
+# module.waf.module.kms.aws_iam_role.edge_62 will be updated in-place
+# module.mllp_gateway.aws_kms_key.logs_13 must be replaced
+# module.s3_archive.aws_lambda_function.main_26 must be replaced
+# module.mllp_gateway.aws_route53_record.this_35 will be created
+# module.github_runner.module.dns.aws_s3_bucket.logs_15 will be updated in-place
+# module.waf.aws_security_group.main_78 will be destroyed
+# module.vpn.module.sg.datadog_monitor.this_63 will be destroyed
+# module.backup_plan.aws_lambda_function.edge_22 will be created
+# module.datadog_monitors.aws_instance.main_89 will be created
+# module.s3_archive.module.iam.aws_kms_key.logs_13 will be created
+# module.waf.module.dns.aws_s3_bucket.logs_18 will be updated in-place
+# module.datadog_monitors.aws_kms_key.this_19 must be replaced
+# module.mllp_gateway.aws_s3_bucket.main_65 will be destroyed
+# module.github_runner.aws_instance.main_82 will be updated in-place
+# module.waf.aws_iam_role.main_39 will be updated in-place
+# module.backup_plan.module.dns.aws_iam_policy.logs_28 will be updated in-place
+# module.waf.aws_s3_bucket.main_34 must be replaced
